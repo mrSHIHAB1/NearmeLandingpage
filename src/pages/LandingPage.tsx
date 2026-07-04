@@ -26,7 +26,10 @@ export default function LandingPage() {
       {/* Header */}
       <header className={`header ${scrolled ? 'scrolled' : ''}`}>
         <div className="logo-section">
-          <img src={logo} alt="NearMe Logo" className="logo" />
+          <div className="logo-wrapper">
+            <img src={logo} alt="NearMe Logo" className="logo" />
+            <span className="logo-text">Near Me</span>
+          </div>
         </div>
         <nav className="nav-menu">
           <a href="#about">About</a>
@@ -74,31 +77,36 @@ export default function LandingPage() {
       {/* About Section */}
       <section id="about" className="about-section">
         <div className="about-content">
-          <span className="section-badge">About Near Me</span>
-          <h2 className="section-title">A neighborhood marketplace, reinvented.</h2>
-          <p className="about-description">
-            We built Near Me because finding a reliable plumber, tutor, salon or mechanic shouldn't mean scrolling through endless directories. Open the app, see what's around you on a live map, and connect instantly.
-          </p>
-          <p className="about-subtext">
-            Every provider is verified. Every review is real. Every conversation is one tap away.
-          </p>
+          <div className="about-left">
+            <span className="section-badge">About Near Me</span>
+            <h2 className="section-title">A neighborhood marketplace, reinvented.</h2>
+          </div>
+          
+          <div className="about-right">
+            <p className="about-description">
+              We built Near Me because finding a reliable plumber, tutor, salon or mechanic shouldn't mean scrolling through endless directories. Open the app, see what's around you on a live map, and connect instantly.
+            </p>
+            <p className="about-subtext">
+              Every provider is verified. Every review is real. Every conversation is one tap away.
+            </p>
 
-          <div className="features-grid">
-            <div className="feature-item">
-              <span className="feature-dot"></span>
-              <span className="feature-text">Verified providers</span>
-            </div>
-            <div className="feature-item">
-              <span className="feature-dot"></span>
-              <span className="feature-text">Real-time chat</span>
-            </div>
-            <div className="feature-item">
-              <span className="feature-dot"></span>
-              <span className="feature-text">Map-first search</span>
-            </div>
-            <div className="feature-item">
-              <span className="feature-dot"></span>
-              <span className="feature-text">Transparent pricing</span>
+            <div className="features-grid">
+              <div className="feature-item">
+                <span className="feature-dot"></span>
+                <span className="feature-text">Verified providers</span>
+              </div>
+              <div className="feature-item">
+                <span className="feature-dot"></span>
+                <span className="feature-text">Real-time chat</span>
+              </div>
+              <div className="feature-item">
+                <span className="feature-dot"></span>
+                <span className="feature-text">Map-first search</span>
+              </div>
+              <div className="feature-item">
+                <span className="feature-dot"></span>
+                <span className="feature-text">Transparent pricing</span>
+              </div>
             </div>
           </div>
         </div>
@@ -133,7 +141,7 @@ export default function LandingPage() {
             <p>Pinpoint accuracy</p>
           </div>
           <div className="how-card small">
-            <h4>Socket.IO chat</h4>
+            <h4>Real-time chat</h4>
             <p>Instant messaging</p>
           </div>
           <div className="how-card small">
@@ -142,7 +150,7 @@ export default function LandingPage() {
           </div>
           <div className="how-card small">
             <h4>Verified profiles</h4>
-            <p>0+ business check</p>
+            <p>business verification</p>
           </div>
         </div>
       </section>

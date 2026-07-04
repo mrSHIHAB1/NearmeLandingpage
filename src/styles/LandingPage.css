@@ -38,7 +38,22 @@
   flex: 1;
   display: flex;
   justify-content: flex-start;
+  align-items: center;
   flex-shrink: 0;
+}
+
+.logo-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.logo-text {
+  font-size: 14px;
+  font-weight: 800;
+  color: #000;
+  letter-spacing: 0.5px;
 }
 
 .logo {
@@ -226,7 +241,17 @@
 }
 
 .about-content {
-  max-width: 800px;
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.about-left {
+  flex: 1;
+}
+
+.about-right {
+  flex: 1.2;
 }
 
 .section-badge {
@@ -275,12 +300,21 @@
 }
 
 .feature-dot {
-  display: inline-block;
-  width: 12px;
-  height: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
   background-color: #ff6b35;
   border-radius: 50%;
   flex-shrink: 0;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.feature-dot::after {
+  content: "✓";
 }
 
 .feature-text {
@@ -392,6 +426,11 @@
   .about-section,
   .how-works-section {
     padding: 80px 40px;
+  }
+
+  .about-content {
+    flex-direction: column;
+    gap: 40px;
   }
 
   .section-title {
