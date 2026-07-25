@@ -21,6 +21,7 @@ export default function LandingPage() {
     }
   };
 
+  
   return (
     <div className="landing-container" onScroll={handleScroll}>
       {/* Header */}
@@ -47,7 +48,7 @@ export default function LandingPage() {
         <div className="hero-content">
           <span className="live-badge">🔴 Live in 40+ cities</span>
           <h1 className="hero-title">
-            Local services, <span className="highlight">right around you</span>
+            Find local experts, <span className="highlight">you can trust</span>
           </h1>
           <p className="hero-description">
             Near Me connects you with trusted businesses nearby — search, compare, book services at local near-me-find-app
