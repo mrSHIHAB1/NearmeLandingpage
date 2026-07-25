@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "../styles/LandingPage.css";
-import logo from "../assets/nearmelogo.png";
+import logo from "../assets/nearme2.png";
 import screen1 from "../assets/screen1.png";
 import screen2 from "../assets/screen2.png";
 import screen3 from "../assets/screen3.png";
@@ -29,7 +29,7 @@ export default function LandingPage() {
         <div className="logo-section">
           <div className="logo-wrapper">
             <img src={logo} alt="NearMe Logo" className="logo" />
-            <span className="logo-text">Near Me</span>
+            {/* <span className="logo-text">Near Me</span> */}
           </div>
         </div>
         <nav className="nav-menu">
@@ -48,7 +48,7 @@ export default function LandingPage() {
         <div className="hero-content">
           <span className="live-badge">🔴 Live in 40+ cities</span>
           <h1 className="hero-title">
-            Find local experts, <span className="highlight">you can trust</span>
+            Find local experts <span className="highlight">you can trust</span>
           </h1>
           <p className="hero-description">
             Near Me connects you with trusted businesses nearby — search, compare, book services at local near-me-find-app
@@ -355,7 +355,7 @@ export default function LandingPage() {
         <div className="footer-content">
           <div className="footer-logo">
             <img src={logo} alt="NearMe Logo" className="footer-logo-img" />
-            <span>Near Me</span>
+            {/* <span>Near Me</span> */}
           </div>
           <div className="footer-links">
             <a href="#privacy">Privacy</a>
